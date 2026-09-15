@@ -79,8 +79,8 @@
         <a href="#overview">Overview</a>
         <a href="#benchmark">Benchmark</a>
         <a href="#demos">Demos</a>
-        <a href="#results">Results</a>
         <a href="#real-world">Real world</a>
+        <a href="#results">Results</a>
         <a class="nav-cta" href="#resources">Get the assets <span aria-hidden="true">↗</span></a>
       </nav>
     </div>
@@ -221,15 +221,6 @@
                 </li>
               </ul>
             </div>
-            <!-- <div class="benchmark-scene-overview">
-              <figure class="benchmark-figure benchmark-contact-sheet" id="all-scenes-overview">
-                <button class="zoom-trigger" type="button" data-lightbox="static/images/all_scenes_contact_sheet.jpg" data-alt="All 36 indoor scenes, with four fire-template views per scene" aria-label="Enlarge the overview of all 36 fire scenes">
-                  <img src="static/images/all_scenes_contact_sheet.jpg" width="1920" height="1728" alt="Contact sheet showing all 36 indoor scenes and their four fire-template views, grouped by scene ID" loading="lazy">
-                  <span aria-hidden="true">Expand overview &#8599;</span>
-                </button>
-                <figcaption><span><strong>All scenes at a glance.</strong> 36 scenes &middot; 144 template views</span><a href="static/images/all_scenes_contact_sheet.jpg" target="_blank" rel="noopener">Open original &#8599;</a></figcaption>
-              </figure>
-            </div> -->
           </article>
 
           <article class="benchmark-module benchmark-framework" aria-labelledby="benchmark-framework-title">
@@ -447,8 +438,14 @@
       <div class="shell">
         <div class="section-heading section-heading-light" data-reveal>
           <div><p class="section-kicker">Four semantic templates</p><h2 id="fire-gallery-title">Fire scenarios across indoor scenes.</h2></div>
-          <p>Explore four template views in each of 36 indoor scenes, with matching fire-sensor observations. Each scene shares a medium-severity fire plan.</p>
+          <p>FireWorld offers a broad range of fire scenarios across diverse indoor environments. The gallery below presents selected examples, paired with corresponding sensor observations.</p>
         </div>
+        <figure class="gallery-scene-overview" id="all-scenes-overview">
+          <button class="zoom-trigger" type="button" data-lightbox="static/images/all_scenes_contact_sheet.jpg" data-alt="All 36 indoor scenes, with four fire-template views per scene" aria-label="Enlarge the overview of all 36 fire scenes">
+            <img src="static/images/all_scenes_contact_sheet.jpg" width="1920" height="1728" alt="Contact sheet showing 36 indoor scenes and their four fire-template views, grouped by scene ID" loading="lazy" decoding="async">
+            <span aria-hidden="true">Expand &#8599;</span>
+          </button>
+        </figure>
         <div class="gallery-toolbar">
           <label for="fire-gallery-scene">Scene
             <select id="fire-gallery-scene" data-gallery-scene disabled><option value="Nfvxx8J5NCo">Nfvxx8J5NCo</option></select>
@@ -650,10 +647,10 @@
       <div class="shell">
         <div class="navigation-heading" data-reveal>
           <div>
-            <p class="section-kicker">Fire impact &amp; FireNav effectiveness</p>
-            <h2 id="fire-impact-heading">Successful person search under fire conditions.</h2>
-            <p class="navigation-summary">In this person-search case, conventional navigation succeeds without fire but fails in the fire environment, illustrating the impact of fire on navigation. FireNav successfully reaches the person under fire conditions, demonstrating its effectiveness.</p>
-            <p class="navigation-summary">All nine views play in sync. Play, pause, or seek any video to control the comparison.</p>
+            <p class="section-kicker">Navigation demos</p>
+            <h2 id="fire-impact-heading">Navigation performance under dynamic fire.</h2>
+            <p class="navigation-summary">Dynamic fire degrades the success and efficiency of conventional navigation. FireNav combines multimodal perception with hazard-aware planning to improve search performance and reduce hazard exposure, with consistent gains across scene scales, fire conditions, and team sizes. The person-search comparison below illustrates the resulting difference in task completion.</p>
+            <p class="navigation-summary">Use any video's controls to play, pause, or seek all nine synchronized views.</p>
           </div>
         </div>
         <div class="navigation-case navigation-success">
@@ -737,7 +734,7 @@
     <section class="section section-navigation" id="navigation-demos" data-synchronized-videos>
       <div class="shell">
         <div class="navigation-heading" data-reveal>
-          <div><p class="section-kicker">Navigation demos</p><h2>Cooperative navigation in fire.</h2><p class="navigation-summary">Risk-blind and risk-aware planning, compared side by side across robot views.</p></div>
+          <div><p class="section-kicker">Navigation demos</p><h2>Cooperative Navigation with Risk-awareness</h2><p class="navigation-summary">These demonstrations compare cooperative navigation with and without risk awareness, illustrating how accounting for evolving hazards helps robot teams reduce exposure during search.</p></div>
           <div class="navigation-intro">
             <label class="navigation-category" for="navigation-category">Category
               <select id="navigation-category" data-navigation-category><option value="person">Person search</option><option value="bed">Bed search</option></select>
@@ -792,6 +789,97 @@
               </div>
               <figcaption><h3>Combined view</h3></figcaption>
             </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-dark real-section" id="real-world">
+      <div class="shell physical-heading" data-reveal>
+        <p class="section-kicker">Physical deployment &amp; experiments</p>
+        <h2>From simulation to two quadruped robots.</h2>
+      </div>
+      <div class="shell real-grid">
+        <figure class="media-frame media-frame-dark robot-platforms" data-reveal>
+          <button class="zoom-trigger" type="button" data-lightbox="static/images/robots.png" data-alt="Two Unitree Go2 robots with their onboard sensors and computing hardware" aria-label="Enlarge the two robot platforms">
+            <img src="static/images/robots.png" width="1162" height="424" alt="Two physical Unitree Go2 robots equipped with Intel RealSense D455 cameras, Livox Mid-360 LiDAR, and NVIDIA Jetson Orin computers" loading="lazy">
+            <span aria-hidden="true">Expand ↗</span>
+          </button>
+          <figcaption><span>Hardware platform</span><strong>2 × Unitree Go2</strong></figcaption>
+        </figure>
+        <div class="physical-setup" data-reveal data-delay="1">
+          <p>Two Unitree Go2 robots cooperatively search for person and bed targets, with onboard sensing, localization, and trajectory tracking.</p>
+          <dl class="hardware-specs">
+            <div><dt>RGB-D camera</dt><dd>Intel RealSense D455</dd></div>
+            <div><dt>3D LiDAR</dt><dd>Livox Mid-360</dd></div>
+            <div><dt>Onboard compute</dt><dd>NVIDIA Jetson Orin</dd></div>
+            <div><dt>Localization</dt><dd>FAST-LIO2</dd></div>
+          </dl>
+          <div class="runtime-row" aria-label="System runtime">
+            <div><strong>≈10 Hz</strong><span>Onboard control</span></div>
+            <div><strong>≈4 Hz</strong><span>Navigation loop</span></div>
+            <div><strong>2.1 s</strong><span>Global VLM plan</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="shell physical-transfer" data-reveal>
+        <h3>From planned trajectories to physical execution</h3>
+        <p>Given the current map and robot poses, the framework generates navigation actions and their corresponding motion trajectories in the simulation environment. The trajectories are sent to the physical robots, which track them using LiDAR-based pose estimates. High-level perception and planning remain unchanged from the simulation setup, while trajectory tracking and low-level motion execution run on the physical robots.</p>
+        <ol class="transfer-steps" aria-label="Simulation-to-robot execution pipeline">
+          <li><span>01 / PLAN IN SIMULATION</span><strong>Map + robot poses → actions + trajectories</strong></li>
+          <li><span>02 / TRANSFER</span><strong>Send planned trajectories to the robots</strong></li>
+          <li><span>03 / EXECUTE ON ROBOTS</span><strong>LiDAR-based tracking + motion execution</strong></li>
+        </ol>
+      </div>
+      <div class="shell physical-recordings" id="physical-demos">
+        <h3 class="recordings-heading" data-reveal>Physical search experiments</h3>
+        <div class="demo-grid">
+          <figure class="demo-card" data-reveal>
+            <div class="demo-stage" data-demo="physical-person" aria-label="Physical experiment searching for a person">
+              <div class="demo-placeholder"><span class="demo-placeholder-mark" aria-hidden="true">01 / PERSON SEARCH</span><strong>Find the person</strong><span>Video forthcoming</span></div>
+            </div>
+            <figcaption><h3>Person search</h3></figcaption>
+          </figure>
+          <figure class="demo-card" data-reveal data-delay="1">
+            <div class="demo-stage" data-demo="physical-bed" aria-label="Physical experiment searching for a bed">
+              <div class="demo-placeholder"><span class="demo-placeholder-mark" aria-hidden="true">02 / BED SEARCH</span><strong>Find the bed</strong><span>Video forthcoming</span></div>
+            </div>
+            <figcaption><h3>Bed search</h3></figcaption>
+          </figure>
+        </div>
+      </div>
+      <div class="shell physical-details">
+        <!-- <div class="experiment-table-block" data-reveal>
+          <h3 id="grounding-heading">Physical and empirical grounding</h3>
+          <p id="grounding-note">FireWorld targets decision-relevant physical structure rather than CFD-level predictive accuracy.</p>
+          <div class="experiment-table-scroll" role="region" aria-labelledby="grounding-heading" tabindex="0">
+            <table class="experiment-table grounding-table" aria-describedby="grounding-note">
+              <caption>Sources of physical and empirical grounding in FireWorld</caption>
+              <colgroup><col class="grounding-stage"><col class="grounding-type"><col></colgroup>
+              <thead><tr><th scope="col">Stage</th><th scope="col">Grounding</th><th scope="col">FireWorld realization</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">Scene and material inputs</th><td>Physical attributes</td><td>Object geometry, structural boundaries, flammability, and smoke yield.</td></tr>
+                <tr><th scope="row">Fire initialization</th><td>Physical source conditions</td><td>Ignition location and time, source temperature, fuel mass, and intensity.</td></tr>
+                <tr><th scope="row">Hazard evolution</th><td>Physics-inspired mechanisms</td><td>Heat diffusion, buoyancy, ignition, fuel consumption, flame and smoke generation, dissipation, and cooling.</td></tr>
+                <tr><th scope="row">RGB-D and thermal sensing</th><td>Hazard-coupled observations</td><td>Smoke-dependent RGB-D degradation and temperature-derived thermal response.</td></tr>
+                <tr><th scope="row">Radar sensing</th><td>Empirically motivated behavior</td><td>Sparse geometric observations approximating the smoke-resilient characteristics of mmWave sensing.</td></tr>
+                <tr><th scope="row">Intended fidelity</th><td>Decision-oriented physical structure</td><td>Reproducible, geometry-aware, and temporally evolving hazards for embodied perception and planning.</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div> -->
+        <div class="experiment-table-block" data-reveal>
+          <h3 id="runtime-heading">Online navigation runtime</h3>
+          <p id="runtime-note">Mean and standard deviation over 100 runs, in milliseconds. VLM planning is invoked only during global replanning. Deployment on two physical quadruped robots demonstrates the framework’s feasibility for real-world, closed-loop cooperative navigation with practical runtime overhead.</p>
+          <div class="experiment-table-scroll" role="region" aria-labelledby="runtime-heading" tabindex="0">
+            <table class="experiment-table runtime-table" aria-describedby="runtime-note">
+              <caption>Runtime breakdown of the online navigation pipeline (ms)</caption>
+              <thead><tr><th scope="col">Statistic</th><th scope="col">Preprocessing</th><th scope="col">Mapping</th><th scope="col">Exploration<br>planning</th><th scope="col">VLM<br>planning</th><th scope="col">Visualization</th><th scope="col">Communication</th><th scope="col">Action<br>completion</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">Mean (ms)</th><td>57.0</td><td>89.63</td><td>100.1</td><td>2155.4</td><td>33.7</td><td>4.31</td><td>378.4</td></tr>
+                <tr><th scope="row">Std. (ms)</th><td>32.6</td><td>34.16</td><td>15.9</td><td>578.6</td><td>12.1</td><td>13.83</td><td>112.43</td></tr>
+              </tbody>
+            </table>
           </div>
         </div>
       </div>
@@ -1096,97 +1184,6 @@
               </div>
             </div>
           </article>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section section-dark real-section" id="real-world">
-      <div class="shell physical-heading" data-reveal>
-        <p class="section-kicker">Physical deployment &amp; experiments</p>
-        <h2>From simulation to two quadruped robots.</h2>
-      </div>
-      <div class="shell real-grid">
-        <figure class="media-frame media-frame-dark robot-platforms" data-reveal>
-          <button class="zoom-trigger" type="button" data-lightbox="static/images/robots.png" data-alt="Two Unitree Go2 robots with their onboard sensors and computing hardware" aria-label="Enlarge the two robot platforms">
-            <img src="static/images/robots.png" width="1162" height="424" alt="Two physical Unitree Go2 robots equipped with Intel RealSense D455 cameras, Livox Mid-360 LiDAR, and NVIDIA Jetson Orin computers" loading="lazy">
-            <span aria-hidden="true">Expand ↗</span>
-          </button>
-          <figcaption><span>Hardware platform</span><strong>2 × Unitree Go2</strong></figcaption>
-        </figure>
-        <div class="physical-setup" data-reveal data-delay="1">
-          <p>Two Unitree Go2 robots cooperatively search for person and bed targets, with onboard sensing, localization, and trajectory tracking.</p>
-          <dl class="hardware-specs">
-            <div><dt>RGB-D camera</dt><dd>Intel RealSense D455</dd></div>
-            <div><dt>3D LiDAR</dt><dd>Livox Mid-360</dd></div>
-            <div><dt>Onboard compute</dt><dd>NVIDIA Jetson Orin</dd></div>
-            <div><dt>Localization</dt><dd>FAST-LIO2</dd></div>
-          </dl>
-          <div class="runtime-row" aria-label="System runtime">
-            <div><strong>≈10 Hz</strong><span>Onboard control</span></div>
-            <div><strong>≈4 Hz</strong><span>Navigation loop</span></div>
-            <div><strong>2.1 s</strong><span>Global VLM plan</span></div>
-          </div>
-        </div>
-      </div>
-      <div class="shell physical-transfer" data-reveal>
-        <h3>From planned trajectories to physical execution</h3>
-        <p>Given the current map and robot poses, the framework generates navigation actions and their corresponding motion trajectories in the simulation environment. The trajectories are sent to the physical robots, which track them using LiDAR-based pose estimates. High-level perception and planning remain unchanged from the simulation setup, while trajectory tracking and low-level motion execution run on the physical robots.</p>
-        <ol class="transfer-steps" aria-label="Simulation-to-robot execution pipeline">
-          <li><span>01 / PLAN IN SIMULATION</span><strong>Map + robot poses → actions + trajectories</strong></li>
-          <li><span>02 / TRANSFER</span><strong>Send planned trajectories to the robots</strong></li>
-          <li><span>03 / EXECUTE ON ROBOTS</span><strong>LiDAR-based tracking + motion execution</strong></li>
-        </ol>
-      </div>
-      <div class="shell physical-recordings" id="physical-demos">
-        <h3 class="recordings-heading" data-reveal>Physical search experiments</h3>
-        <div class="demo-grid">
-          <figure class="demo-card" data-reveal>
-            <div class="demo-stage" data-demo="physical-person" aria-label="Physical experiment searching for a person">
-              <div class="demo-placeholder"><span class="demo-placeholder-mark" aria-hidden="true">01 / PERSON SEARCH</span><strong>Find the person</strong><span>Video forthcoming</span></div>
-            </div>
-            <figcaption><h3>Person search</h3></figcaption>
-          </figure>
-          <figure class="demo-card" data-reveal data-delay="1">
-            <div class="demo-stage" data-demo="physical-bed" aria-label="Physical experiment searching for a bed">
-              <div class="demo-placeholder"><span class="demo-placeholder-mark" aria-hidden="true">02 / BED SEARCH</span><strong>Find the bed</strong><span>Video forthcoming</span></div>
-            </div>
-            <figcaption><h3>Bed search</h3></figcaption>
-          </figure>
-        </div>
-      </div>
-      <div class="shell physical-details">
-        <!-- <div class="experiment-table-block" data-reveal>
-          <h3 id="grounding-heading">Physical and empirical grounding</h3>
-          <p id="grounding-note">FireWorld targets decision-relevant physical structure rather than CFD-level predictive accuracy.</p>
-          <div class="experiment-table-scroll" role="region" aria-labelledby="grounding-heading" tabindex="0">
-            <table class="experiment-table grounding-table" aria-describedby="grounding-note">
-              <caption>Sources of physical and empirical grounding in FireWorld</caption>
-              <colgroup><col class="grounding-stage"><col class="grounding-type"><col></colgroup>
-              <thead><tr><th scope="col">Stage</th><th scope="col">Grounding</th><th scope="col">FireWorld realization</th></tr></thead>
-              <tbody>
-                <tr><th scope="row">Scene and material inputs</th><td>Physical attributes</td><td>Object geometry, structural boundaries, flammability, and smoke yield.</td></tr>
-                <tr><th scope="row">Fire initialization</th><td>Physical source conditions</td><td>Ignition location and time, source temperature, fuel mass, and intensity.</td></tr>
-                <tr><th scope="row">Hazard evolution</th><td>Physics-inspired mechanisms</td><td>Heat diffusion, buoyancy, ignition, fuel consumption, flame and smoke generation, dissipation, and cooling.</td></tr>
-                <tr><th scope="row">RGB-D and thermal sensing</th><td>Hazard-coupled observations</td><td>Smoke-dependent RGB-D degradation and temperature-derived thermal response.</td></tr>
-                <tr><th scope="row">Radar sensing</th><td>Empirically motivated behavior</td><td>Sparse geometric observations approximating the smoke-resilient characteristics of mmWave sensing.</td></tr>
-                <tr><th scope="row">Intended fidelity</th><td>Decision-oriented physical structure</td><td>Reproducible, geometry-aware, and temporally evolving hazards for embodied perception and planning.</td></tr>
-              </tbody>
-            </table>
-          </div>
-        </div> -->
-        <div class="experiment-table-block" data-reveal>
-          <h3 id="runtime-heading">Online navigation runtime</h3>
-          <p id="runtime-note">Mean and standard deviation over 100 runs, in milliseconds. VLM planning is invoked only during global replanning. Deployment on two physical quadruped robots demonstrates the framework’s feasibility for real-world, closed-loop cooperative navigation with practical runtime overhead.</p>
-          <div class="experiment-table-scroll" role="region" aria-labelledby="runtime-heading" tabindex="0">
-            <table class="experiment-table runtime-table" aria-describedby="runtime-note">
-              <caption>Runtime breakdown of the online navigation pipeline (ms)</caption>
-              <thead><tr><th scope="col">Statistic</th><th scope="col">Preprocessing</th><th scope="col">Mapping</th><th scope="col">Exploration<br>planning</th><th scope="col">VLM<br>planning</th><th scope="col">Visualization</th><th scope="col">Communication</th><th scope="col">Action<br>completion</th></tr></thead>
-              <tbody>
-                <tr><th scope="row">Mean (ms)</th><td>57.0</td><td>89.63</td><td>100.1</td><td>2155.4</td><td>33.7</td><td>4.31</td><td>378.4</td></tr>
-                <tr><th scope="row">Std. (ms)</th><td>32.6</td><td>34.16</td><td>15.9</td><td>578.6</td><td>12.1</td><td>13.83</td><td>112.43</td></tr>
-              </tbody>
-            </table>
           </div>
         </div>
       </div>
