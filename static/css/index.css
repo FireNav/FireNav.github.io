@@ -377,28 +377,35 @@ button {
   color: var(--amber);
 }
 
-.submission-note {
+.paper-byline {
+  margin-top: 24px;
+  color: var(--white);
+}
+
+.paper-authors {
+  margin: 0;
+  font-size: clamp(1rem, 1.4vw, 1.25rem);
+  line-height: 1.65;
+}
+
+.paper-authors span {
+  white-space: nowrap;
+}
+
+.paper-byline sup {
+  color: var(--amber);
+  font: 0.65em var(--mono);
+}
+
+.paper-affiliations {
   display: flex;
-  gap: 11px;
-  align-items: center;
-  margin-top: 32px;
-  color: rgba(255, 253, 248, 0.72);
-  font-family: var(--mono);
-  font-size: 11px;
-  letter-spacing: 0.02em;
-}
-
-.submission-note strong {
-  color: rgba(255, 253, 248, 0.82);
-  font-weight: 500;
-}
-
-.status-dot {
-  width: 7px;
-  height: 7px;
-  flex: 0 0 auto;
-  border-radius: 50%;
-  background: var(--lime);
+  flex-wrap: wrap;
+  gap: 2px 15px;
+  margin: 8px 0 0;
+  padding: 0;
+  color: rgba(255, 253, 248, 0.85);
+  font-size: 0.85rem;
+  list-style: none;
 }
 
 .hero-visual {
@@ -2047,14 +2054,6 @@ a.resource-card:focus-visible,
 
   .hero-lede {
     font-size: 1rem;
-  }
-
-  .submission-note {
-    align-items: flex-start;
-  }
-
-  .status-dot {
-    margin-top: 5px;
   }
 
   .stat-rail > div {

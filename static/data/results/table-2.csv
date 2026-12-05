@@ -2,6 +2,5 @@
 Scene and material inputs,Physical attributes,"Object geometry, structural boundaries, flammability, and smoke yield."
 Fire initialization,Physical source conditions,"Ignition location and time, source temperature, fuel mass, and intensity."
 Hazard evolution,Physics-inspired mechanisms,"Heat diffusion, buoyancy, ignition, fuel consumption, flame and smoke generation, dissipation, and cooling."
-RGB-D and thermal sensing,Hazard-coupled observations,Smoke-dependent RGB-D degradation and temperature-derived thermal response.
-Radar sensing,Empirically motivated behavior,Sparse geometric observations approximating the smoke-resilient characteristics of mmWave sensing.
-Intended fidelity,Decision-oriented physical structure,"Reproducible, geometry-aware, and temporally evolving hazards for embodied perception and planning."
+Multimodal sensor synthesis,Physical principles and empirical studies,"Smoke-dependent optical degradation, temperature-derived thermal observations, and radar-like observations approximating smoke-resilient sensing."
+Model calibration and validation,Experimental measurements and FDS references,"Thermal and smoke-model calibration, fixed-parameter evaluation, and conditional material-front comparison."

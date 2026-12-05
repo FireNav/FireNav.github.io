@@ -1,6 +1,6 @@
 # FireNav project page
 
-Static project website for **FireNav: A Physics-Grounded Benchmark for Cooperative Multi-Agent Navigation in Dynamic Indoor Fire Environments**.
+Static project website for the [MobiSys 2027 manuscript](static/pdfs/FireNav_MobiSys2027.pdf), **FireNav: A Physics-Grounded Benchmark for Cooperative Multi-Agent Navigation in Dynamic Indoor Fire Environments**.
 
 ## Preview locally
 
@@ -68,25 +68,17 @@ Physical deployment and experiments share one section, with the two-robot hardwa
 
 ## Paper results
 
-The Experimental Evaluation section contains the six experimental figures
-(Figures 6–11) and eight tables from the paper. A direct-link index leads to each
-comparison figure and table. All content is displayed in five topic groups:
-overall performance, ablation studies, MicroBenchmark Experiments, physical
-validation, and infrastructure evaluation. Tables appear alongside the related
-figures and remain fully expanded. Each figure opens in the image viewer and
-links to its original vector PDF and related tables. Tables preserve the source
-values, units, bold entries, and underlines, and provide CSV downloads. Wide
-tables scroll within their own containers on small screens. The index and all
-figures and tables remain accessible without JavaScript.
+The Experimental Evaluation section presents Figures 6–12 and Tables 1–5 of the
+MobiSys manuscript. It includes FireWorld’s validation against measured fire
+data and Fire Dynamics Simulator references, navigation comparisons, ablations,
+and physical robot experiments. Each table has a CSV download and a link to the
+corresponding manuscript page. Each figure has a standalone PDF.
 
 Assets live in `static/images/results/`, `static/pdfs/results/`, and
-`static/data/results/`. The latter includes a source manifest with figure hashes
-and table row counts. To refresh from the paper source, install PyMuPDF and Pillow,
-then run `python scripts/import-paper-results.py --paper-dir ..`. The importer reads
-the active tables in `sections/appendix.tex` and the six original figure PDFs,
-ignores commented-out drafts, and updates the Results markup. Figure numbering,
-table titles, and paper page links are defined in the importer and should be
-reviewed when the manuscript changes. The website itself requires no build step.
+`static/data/results/`. To regenerate them and the Results section from the
+bundled manuscript, install PyMuPDF and Pillow, then run
+`python scripts/import-paper-results.py` from the website directory.
+The website itself requires no build step.
 
 ## Code and fire plans
 
@@ -103,10 +95,6 @@ scenes/4ok3usBNeis/plans/4ok3usBNeis_multi_origin_medium_0e3c1811e576.json
 ## Data release
 
 Dataset, model weights, and embodied assets are available on [Google Drive](https://drive.google.com/drive/folders/1CXMR67kMRdj6dJoohCUBJ_WgjwU3BPbQ?usp=drive_lin).
-
-## Before public release
-
-Author metadata and BibTeX are intentionally anonymous for double-blind review and should be updated after acceptance.
 
 ## Credits
 
