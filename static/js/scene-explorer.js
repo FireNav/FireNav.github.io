@@ -18,6 +18,10 @@ if (explorer) {
   const top = explorer.querySelector("[data-scene-top]");
   const reset = explorer.querySelector("[data-scene-reset]");
   const modelControls = [appearance, cutaway, top, reset];
+  // Pages excludes the large models. Local previews use the same files on disk.
+  const modelRoot = window.location.hostname === "firenav.github.io"
+    ? "https://raw.githubusercontent.com/FireNav/FireNav.github.io/eef3cc4a2a004216e4269f217f174ffa09e44b6e/scens/"
+    : "scens/";
   if (window.location.protocol === "file:") {
     viewport.setAttribute("aria-busy", "false");
     scroll.setAttribute("aria-busy", "false");
@@ -358,7 +362,8 @@ if (explorer) {
         // Share initialization if a user switches scenes while modules load.
         viewer = await (viewerPromise ||= createViewer().catch((error) => { viewerPromise = null; throw error; }));
         if (!isCurrent()) return;
-        const buffer = await readModel(base + sceneId + ".semantic.glb", signal, isCurrent);
+        const modelUrl = modelRoot + sceneId + "/" + sceneId + ".semantic.glb";
+        const buffer = await readModel(modelUrl, signal, isCurrent);
         if (!isCurrent()) return;
         status.textContent = "Preparing scene for exploration…";
         const loaded = await viewer.load(buffer, isCurrent);

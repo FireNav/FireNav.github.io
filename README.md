@@ -28,7 +28,12 @@ with this capability or selects another available localhost port.
 
 ## Publish
 
-The site has no build step and can be served directly by GitHub Pages. Point the Pages deployment at this directory (or publish its contents at the repository root).
+GitHub Pages publishes the root of `master` with Jekyll. The exclusion in
+[`_config.yml`](_config.yml) keeps the 36 GLB models out of the published site
+to stay within the 1 GB limit. On `firenav.github.io` the scene explorer loads
+each model on demand from a pinned repository commit. Local previews read the
+models from `scens/`. When updating models, push the new files first, then
+update the commit in [`scene-explorer.js`](static/js/scene-explorer.js).
 
 ## Demo media
 
